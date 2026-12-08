@@ -1,4 +1,4 @@
-# @magpie-community/opencode-howtofix-auth
+# magpie-howtofix-auth
 
 **HowToFix**（howtofix.id · `https://api.howtofix.id/v1`）的 magpie / OpenCode 供应商插件。
 *Provider plugin for magpie / OpenCode. 中文在上，English below.*
